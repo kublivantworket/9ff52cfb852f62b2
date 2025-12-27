@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.84 BD 720p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Signs & Songs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/1061a21ce29e1488_eng_0.ass
+Filename: 1061a21ce29e1488_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/abfcea1cde9d1e32_eng_1.ass
+Filename: abfcea1cde9d1e32_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll Subs (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/f696ba7df3cd761d_eng_2.ass
+Filename: f696ba7df3cd761d_eng_2.ass
+
+--------------------------------------------------------------------------------
+
